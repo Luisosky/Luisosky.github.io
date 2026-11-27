@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B" />
+      <stop offset="100%" stop-color="#17171B" />
+    </linearGradient>
+    <radialGradient id="glow3" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg3)" />
+  <rect width="400" height="400" rx="24" fill="url(#glow3)" />
+  <rect x="12" y="12" width="376" height="376" rx="18" stroke="#27272A" stroke-width="1.5" />
+  <!-- Tactical FPS reticle motif -->
+  <circle cx="200" cy="184" r="78" stroke="#3F3F46" stroke-width="1.5" stroke-dasharray="8 8" />
+  <circle cx="200" cy="184" r="46" stroke="#F43F5E" stroke-opacity="0.7" stroke-width="2" />
+  <line x1="200" y1="88" x2="200" y2="128" stroke="#E4E4E7" stroke-width="2" stroke-linecap="round" />
+  <line x1="200" y1="240" x2="200" y2="280" stroke="#E4E4E7" stroke-width="2" stroke-linecap="round" />
+  <line x1="104" y1="184" x2="144" y2="184" stroke="#E4E4E7" stroke-width="2" stroke-linecap="round" />
+  <line x1="256" y1="184" x2="296" y2="184" stroke="#E4E4E7" stroke-width="2" stroke-linecap="round" />
+  <circle cx="200" cy="184" r="5" fill="#F43F5E" />
+  <text x="200" y="344" text-anchor="middle" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="14" letter-spacing="2">
+    FPS · SHOOTERS
+  </text>
+</svg>

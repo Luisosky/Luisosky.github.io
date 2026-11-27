@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B" />
+      <stop offset="100%" stop-color="#141418" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg2)" />
+  <rect x="12" y="12" width="376" height="376" rx="18" stroke="#27272A" stroke-width="1.5" />
+  <!-- Minimalist terminal window -->
+  <rect x="56" y="88" width="288" height="196" rx="14" fill="#111114" stroke="#3F3F46" stroke-width="1.5" />
+  <circle cx="80" cy="112" r="5" fill="#52525B" />
+  <circle cx="98" cy="112" r="5" fill="#52525B" />
+  <circle cx="116" cy="112" r="5" fill="#52525B" />
+  <line x1="56" y1="132" x2="344" y2="132" stroke="#27272A" stroke-width="1.5" />
+  <rect x="82" y="156" width="120" height="10" rx="5" fill="#818CF8" fill-opacity="0.7" />
+  <rect x="82" y="182" width="198" height="10" rx="5" fill="#3F3F46" />
+  <rect x="104" y="208" width="164" height="10" rx="5" fill="#34D399" fill-opacity="0.55" />
+  <rect x="82" y="234" width="142" height="10" rx="5" fill="#3F3F46" />
+  <text x="200" y="344" text-anchor="middle" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="14" letter-spacing="2">
+    FULL-STACK &amp; AI
+  </text>
+</svg>

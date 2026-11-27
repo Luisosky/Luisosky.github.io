@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B" />
+      <stop offset="100%" stop-color="#18181B" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg1)" />
+  <rect width="400" height="400" rx="24" fill="url(#glow1)" />
+  <rect x="12" y="12" width="376" height="376" rx="18" stroke="#27272A" stroke-width="1.5" />
+  <!-- Minimalist Quindío Andean peaks -->
+  <path
+    d="M44 295L132 176L194 248L264 150L356 295H44Z"
+    fill="#18181B"
+    stroke="#52525B"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M112 295L194 202L284 295H112Z"
+    fill="#111114"
+    stroke="#818CF8"
+    stroke-opacity="0.65"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <circle cx="290" cy="108" r="22" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1.5" />
+  <text x="200" y="344" text-anchor="middle" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="14" letter-spacing="2">
+    ARMENIA · QUINDÍO
+  </text>
+</svg>
